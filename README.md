@@ -62,7 +62,7 @@ B=L_2\sin\theta_2
 $$
 
 $$
-\theta_1=\operatorname{atan2}(Ay-Bx,Ax+By)
+\theta_1=\mathrm{atan2}(Ay-Bx,Ax+By)
 $$
 
 두 번째 관절각의 부호를 이용하여 Elbow-up과 Elbow-down의 두 가지 해를 구현했습니다.
